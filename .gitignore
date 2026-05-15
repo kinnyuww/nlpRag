@@ -1,0 +1,39 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Claude Code local settings
+.claude/
+
+# Datasets — do not commit raw data
+dataset_split/
+
+# Vector databases — large binary, rebuilt from training data
+stage1/chroma_db/
+response_chroma_db/
+
+# All pipeline outputs (evaluation results, generated reports, visualizations)
+outputs/
+
+# Local agent workspace — not part of this repo
+ragtrans/
+
+# Temporary files
+highrisk_missing.jsonl
+
+# Report documents — stored in docs/reports/ for git tracking
+# (uncomment below to exclude docx from git too)
+# *.docx
